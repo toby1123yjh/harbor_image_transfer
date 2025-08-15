@@ -1,0 +1,16 @@
+target_harbor:
+  url: "http://10.0.122.10"
+  username: ""
+  password: ""
+  insecure: true  # 是否跳过SSL验证
+
+source_harbor:
+  url: "https://docker.hub.cn"
+  username: ""
+  password: ""
+  insecure: true  # 是否跳过SSL验证
+
+images:
+  - source: "image/portal:"
+    target: "dockerhub.local/dev/portal:"
+    deployment_name: portal
